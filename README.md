@@ -1,7 +1,7 @@
 # Progress
 Include inspirada na barra de "Progresso" do [Brasil Play Shox]([brasilplayshox.com.br](https://www.brasilplayshox.com.br))
 
-## Uso
+## USO
 
 ```pawn
 public OnPlayerConnect(playerid)
